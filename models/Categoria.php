@@ -26,7 +26,7 @@ final class Categoria extends Model
             'name'    => $c['nombre'],
             'tagline' => $c['tagline'],
             'icon'    => $c['icono'],
-            'image'   => $c['imagen'],
+            'image'   => abs_url($c['imagen']),
         ], $rows);
     }
 

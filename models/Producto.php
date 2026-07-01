@@ -184,7 +184,7 @@ final class Producto extends Model
             'sizes'     => $this->sizes($id),
             'rating'    => (float)$r['rating'],
             'reviews'   => (int)$r['reviews'],
-            'images'    => $imgs ?: ['https://placehold.co/800x1066?text=Sin+imagen'],
+            'images'    => $imgs ? array_map('abs_url', $imgs) : ['https://placehold.co/800x1066?text=Sin+imagen'],
             'description' => $r['descripcion'] ?? '',
         ];
     }

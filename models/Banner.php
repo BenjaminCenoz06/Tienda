@@ -21,6 +21,11 @@ final class Banner extends Model
                   AND (fecha_inicio IS NULL OR fecha_inicio <= CURDATE())
                   AND (fecha_fin    IS NULL OR fecha_fin    >= CURDATE())
                 ORDER BY orden ASC, id ASC";
-        return $this->db()->query($sql)->fetchAll();
+        $rows = $this->db()->query($sql)->fetchAll();
+        // URL absoluta para que la imagen se vea desde otro dominio (Netlify).
+        foreach ($rows as &$r) {
+            if (isset($r['imagen'])) $r['imagen'] = abs_url($r['imagen']);
+        }
+        return $rows;
     }
 }

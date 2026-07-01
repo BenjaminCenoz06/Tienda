@@ -92,6 +92,21 @@ function slugify(string $text): string
     return $text ?: 'item-' . substr(md5((string)mt_rand()), 0, 6);
 }
 
+/**
+ * Convierte una ruta local (ej. "/uploads/x.webp") en URL ABSOLUTA al host
+ * actual, para que las imágenes subidas por el admin se vean también cuando
+ * la tienda se sirve desde otro dominio (Netlify). Deja intactas las URLs
+ * http(s) externas (ej. Unsplash) y los valores vacíos.
+ */
+function abs_url(?string $path): string
+{
+    $path = (string)$path;
+    if ($path === '' || preg_match('~^https?://~i', $path)) return $path;
+    $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+    $host = $_SERVER['HTTP_HOST'] ?? '';
+    return $host ? $scheme . '://' . $host . '/' . ltrim($path, '/') : $path;
+}
+
 /** Formatea un precio en pesos. */
 function money(float|int|string $n, string $cur = '$'): string
 {
