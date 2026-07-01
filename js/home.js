@@ -5,6 +5,7 @@
 import { ready } from "./main.js";
 import { $, safe } from "./modules/utils.js";
 import { getCategories, getProducts } from "./modules/data.js";
+import { API_BASE } from "./config.js";
 import { cardHTML, renderGrid } from "./modules/products.js";
 import { syncIcons } from "./modules/wishlist.js";
 import { initSliders } from "./modules/sliders.js";
@@ -43,9 +44,10 @@ async function renderHeroBanners() {
   const wrapper = document.querySelector(".hero .swiper-wrapper");
   if (!wrapper) return;
   try {
-    // Banners dinámicos opcionales (solo con backend PHP). En el sitio
-    // estático no existe: se ignora y se conserva el hero por defecto.
-    const res = await fetch("data/banners.json");
+    // Banners dinámicos: desde la API PHP si hay backend, o el JSON local.
+    // Si no hay ninguno, se conserva el hero por defecto del HTML.
+    const url = API_BASE ? `${API_BASE}/api/banners.php?action=active` : "data/banners.json";
+    const res = await fetch(url);
     if (!res.ok) return;
     const raw = await res.json();
     const banners = Array.isArray(raw) ? raw : raw.data;

@@ -1,24 +1,52 @@
 <?php
 /* ============================================================
    config.php · Configuración central del sistema
-   Editá las credenciales de la base de datos según tu servidor.
+
+   ▸ En LOCAL (XAMPP) funciona con los valores por defecto de abajo.
+   ▸ En PRODUCCIÓN (hosting) creá un archivo  config/config.local.php
+     que defina DB_HOST, DB_NAME, DB_USER, DB_PASS y BASE_URL.
+     Ese archivo NO se sube al repositorio (está en .gitignore).
+     Tenés una plantilla en  config/config.local.example.php
    ============================================================ */
 
 declare(strict_types=1);
 
-/* ---------- Base de datos (valores por defecto de XAMPP) ---------- */
-define('DB_HOST', is_file('/.dockerenv') ? 'db' : '127.0.0.1');
-const DB_NAME = 'mariagracia';
-const DB_USER = 'root';
-const DB_PASS = '';          // XAMPP suele venir sin contraseña
-const DB_CHARSET = 'utf8mb4';
+/* ---------- Overrides de producción (no versionado) ---------- */
+if (is_file(__DIR__ . '/config.local.php')) {
+    require_once __DIR__ . '/config.local.php';
+}
+
+/* ---------- Base de datos (por defecto: XAMPP local) ---------- */
+if (!defined('DB_HOST'))    define('DB_HOST', is_file('/.dockerenv') ? 'db' : '127.0.0.1');
+if (!defined('DB_NAME'))    define('DB_NAME', 'mariagracia');
+if (!defined('DB_USER'))    define('DB_USER', 'root');
+if (!defined('DB_PASS'))    define('DB_PASS', '');            // XAMPP suele venir sin contraseña
+if (!defined('DB_CHARSET')) define('DB_CHARSET', 'utf8mb4');
 
 /* ---------- Aplicación ---------- */
-const APP_NAME = 'María Gracia · Admin';
+if (!defined('APP_NAME'))  define('APP_NAME', 'María Gracia · Admin');
+/* Mostrar errores en pantalla (poné false en producción una vez que todo ande). */
+if (!defined('APP_DEBUG')) define('APP_DEBUG', true);
 
-/* URL base del proyecto (ajustar si la carpeta cambia).
-   Ej: si abrís http://localhost/Tienda/  → '/Tienda' */
-define('BASE_URL', is_file('/.dockerenv') ? '' : '/Tienda');
+/* URL base del proyecto (prefijo de la carpeta).
+   ▸ XAMPP en http://localhost/Tienda/  → '/Tienda'
+   ▸ Dominio en la raíz (hosting)        → ''            */
+if (!defined('BASE_URL')) define('BASE_URL', is_file('/.dockerenv') ? '' : '/Tienda');
+
+/* ---------- CORS (solo para la API, permite el fetch desde Netlify) ---------- */
+if (str_contains($_SERVER['SCRIPT_NAME'] ?? '', '/api/')) {
+    /* Los endpoints públicos exponen datos ya públicos; las acciones de
+       administración exigen sesión (cookie), que no viaja cross-site sin
+       credenciales, por lo que '*' es seguro aquí. */
+    header('Access-Control-Allow-Origin: *');
+    header('Access-Control-Allow-Methods: GET, POST, OPTIONS');
+    header('Access-Control-Allow-Headers: Content-Type, X-CSRF-Token');
+    header('Vary: Origin');
+    if (($_SERVER['REQUEST_METHOD'] ?? '') === 'OPTIONS') {
+        http_response_code(204);
+        exit;
+    }
+}
 
 /* Rutas absolutas del sistema de archivos */
 define('ROOT_PATH', dirname(__DIR__));               // .../Tienda
@@ -42,9 +70,9 @@ if (session_status() === PHP_SESSION_NONE) {
 /* ---------- Zona horaria ---------- */
 date_default_timezone_set('America/Argentina/Cordoba');
 
-/* ---------- Errores: visibles en desarrollo ---------- */
+/* ---------- Errores ---------- */
 error_reporting(E_ALL);
-ini_set('display_errors', '1');   // poné '0' en producción
+ini_set('display_errors', APP_DEBUG ? '1' : '0');
 
 /* ---------- Autoloader de modelos (clases en /models) ---------- */
 spl_autoload_register(static function (string $class): void {
