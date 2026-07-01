@@ -1,0 +1,306 @@
+[
+  {
+    "id": "p01",
+    "name": "Vestido Lino Toscana",
+    "category": "vestidos",
+    "price": 89900,
+    "oldPrice": 119900,
+    "currency": "$",
+    "badge": "new",
+    "bestseller": true,
+    "colors": [{ "name": "Marfil", "hex": "#EFE9DD" }, { "name": "Arena", "hex": "#C9B79C" }, { "name": "Negro", "hex": "#1F1F1F" }],
+    "sizes": ["XS", "S", "M", "L"],
+    "rating": 4.8,
+    "reviews": 124,
+    "images": [
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Vestido midi de lino lavado con caída fluida y cintura definida. Una pieza versátil pensada para el día y la noche."
+  },
+  {
+    "id": "p02",
+    "name": "Sweater Oversize Cashmere",
+    "category": "sweaters",
+    "price": 74900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": null,
+    "bestseller": true,
+    "colors": [{ "name": "Camel", "hex": "#BFA58A" }, { "name": "Crudo", "hex": "#EDE6D8" }],
+    "sizes": ["S", "M", "L"],
+    "rating": 4.9,
+    "reviews": 87,
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Tejido suave de mezcla cashmere con silueta amplia y mangas caídas. Abrigo ligero con un acabado premium."
+  },
+  {
+    "id": "p03",
+    "name": "Abrigo Largo Camel",
+    "category": "abrigos",
+    "price": 159900,
+    "oldPrice": 199900,
+    "currency": "$",
+    "badge": "sale",
+    "bestseller": true,
+    "colors": [{ "name": "Camel", "hex": "#BFA58A" }, { "name": "Gris", "hex": "#8C8C8C" }],
+    "sizes": ["S", "M", "L"],
+    "rating": 4.7,
+    "reviews": 56,
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Abrigo recto de paño con solapas clásicas y bolsillos laterales. La pieza estructural que define la temporada."
+  },
+  {
+    "id": "p04",
+    "name": "Jean Wide Leg Vintage",
+    "category": "jeans",
+    "price": 64900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": "new",
+    "bestseller": false,
+    "colors": [{ "name": "Azul medio", "hex": "#5B7494" }, { "name": "Negro", "hex": "#1F1F1F" }],
+    "sizes": ["24", "26", "28", "30", "32"],
+    "rating": 4.6,
+    "reviews": 203,
+    "images": [
+      "https://images.unsplash.com/photo-1582418702059-97ebafb35d09?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Denim de tiro alto y pierna ancha con lavado vintage. Un clásico moderno que estiliza la figura."
+  },
+  {
+    "id": "p05",
+    "name": "Remera Algodón Pima",
+    "category": "remeras",
+    "price": 28900,
+    "oldPrice": 36900,
+    "currency": "$",
+    "badge": "sale",
+    "bestseller": true,
+    "colors": [{ "name": "Blanco", "hex": "#FFFFFF" }, { "name": "Negro", "hex": "#1F1F1F" }, { "name": "Verde salvia", "hex": "#9CAF96" }],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "rating": 4.8,
+    "reviews": 341,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Remera de algodón pima de alta densidad, suave al tacto y con caída perfecta. El básico que nunca falla."
+  },
+  {
+    "id": "p06",
+    "name": "Pantalón Sastrero Fluido",
+    "category": "pantalones",
+    "price": 58900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": null,
+    "bestseller": false,
+    "colors": [{ "name": "Negro", "hex": "#1F1F1F" }, { "name": "Beige", "hex": "#D8C7AE" }],
+    "sizes": ["XS", "S", "M", "L"],
+    "rating": 4.7,
+    "reviews": 78,
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1551489186-cf8726f514f8?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Pantalón de vestir de tela fluida con pinzas y caída impecable. Sastrería relajada para todos los días."
+  },
+  {
+    "id": "p07",
+    "name": "Vestido Slip Satén",
+    "category": "vestidos",
+    "price": 69900,
+    "oldPrice": 84900,
+    "currency": "$",
+    "badge": "sale",
+    "bestseller": true,
+    "colors": [{ "name": "Champagne", "hex": "#E8D9C0" }, { "name": "Verde botella", "hex": "#2E4434" }],
+    "sizes": ["XS", "S", "M", "L"],
+    "rating": 4.9,
+    "reviews": 152,
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Vestido lencero de satén con tiras finas y espalda descubierta. Elegancia sin esfuerzo para la noche."
+  },
+  {
+    "id": "p08",
+    "name": "Bolso Cuero Estructurado",
+    "category": "accesorios",
+    "price": 94900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": "new",
+    "bestseller": false,
+    "colors": [{ "name": "Cognac", "hex": "#A6643C" }, { "name": "Negro", "hex": "#1F1F1F" }],
+    "sizes": ["Único"],
+    "rating": 4.8,
+    "reviews": 64,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Bolso de cuero genuino con estructura firme y herrajes dorados. El accesorio que completa cualquier look."
+  },
+  {
+    "id": "p09",
+    "name": "Cardigan Punto Trenzado",
+    "category": "sweaters",
+    "price": 67900,
+    "oldPrice": 79900,
+    "currency": "$",
+    "badge": "sale",
+    "bestseller": false,
+    "colors": [{ "name": "Crema", "hex": "#EDE6D8" }, { "name": "Camel", "hex": "#BFA58A" }],
+    "sizes": ["S", "M", "L"],
+    "rating": 4.6,
+    "reviews": 41,
+    "images": [
+      "https://images.unsplash.com/photo-1604644401890-0bd678c83788?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Cardigan de punto trenzado con botones de nácar. Una capa acogedora con espíritu artesanal."
+  },
+  {
+    "id": "p10",
+    "name": "Blazer Doble Botonadura",
+    "category": "abrigos",
+    "price": 109900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": null,
+    "bestseller": true,
+    "colors": [{ "name": "Negro", "hex": "#1F1F1F" }, { "name": "Crudo", "hex": "#EDE6D8" }],
+    "sizes": ["XS", "S", "M", "L"],
+    "rating": 4.9,
+    "reviews": 98,
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1507680434567-5739c80be1ac?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Blazer entallado de doble botonadura con hombros estructurados. Poder y feminidad en una sola pieza."
+  },
+  {
+    "id": "p11",
+    "name": "Remera Rayas Náuticas",
+    "category": "remeras",
+    "price": 32900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": null,
+    "bestseller": false,
+    "colors": [{ "name": "Marino", "hex": "#1F3A5F" }, { "name": "Rojo", "hex": "#B23A48" }],
+    "sizes": ["XS", "S", "M", "L"],
+    "rating": 4.5,
+    "reviews": 67,
+    "images": [
+      "https://images.unsplash.com/photo-1554568218-0f1715e72254?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Remera de manga larga con rayas náuticas clásicas en algodón orgánico. Un guiño marinero atemporal."
+  },
+  {
+    "id": "p12",
+    "name": "Pantalón Cargo Lino",
+    "category": "pantalones",
+    "price": 54900,
+    "oldPrice": 64900,
+    "currency": "$",
+    "badge": "sale",
+    "bestseller": false,
+    "colors": [{ "name": "Oliva", "hex": "#6B6B47" }, { "name": "Arena", "hex": "#C9B79C" }],
+    "sizes": ["XS", "S", "M", "L"],
+    "rating": 4.4,
+    "reviews": 33,
+    "images": [
+      "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Pantalón cargo de lino con bolsillos utilitarios y cintura ajustable. Comodidad con actitud."
+  },
+  {
+    "id": "p13",
+    "name": "Jean Skinny Negro",
+    "category": "jeans",
+    "price": 59900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": null,
+    "bestseller": true,
+    "colors": [{ "name": "Negro", "hex": "#1F1F1F" }],
+    "sizes": ["24", "26", "28", "30", "32"],
+    "rating": 4.7,
+    "reviews": 189,
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1475178626620-a4d074967452?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Denim elastizado de tiro alto y corte ceñido en negro profundo. Versatilidad absoluta, de día a noche."
+  },
+  {
+    "id": "p14",
+    "name": "Pañuelo Seda Estampado",
+    "category": "accesorios",
+    "price": 24900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": "new",
+    "bestseller": false,
+    "colors": [{ "name": "Dorado", "hex": "#BFA58A" }, { "name": "Esmeralda", "hex": "#2E4434" }],
+    "sizes": ["Único"],
+    "rating": 4.6,
+    "reviews": 28,
+    "images": [
+      "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Pañuelo de seda 100% con estampado exclusivo pintado a mano. El detalle que transforma cualquier conjunto."
+  },
+  {
+    "id": "p15",
+    "name": "Vestido Camisero Popelín",
+    "category": "vestidos",
+    "price": 62900,
+    "oldPrice": null,
+    "currency": "$",
+    "badge": null,
+    "bestseller": false,
+    "colors": [{ "name": "Blanco", "hex": "#FFFFFF" }, { "name": "Celeste", "hex": "#BBD0DE" }],
+    "sizes": ["XS", "S", "M", "L"],
+    "rating": 4.7,
+    "reviews": 72,
+    "images": [
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Vestido camisero de popelín de algodón con cinturón al tono. Frescura y estructura en una pieza."
+  },
+  {
+    "id": "p16",
+    "name": "Sweater Cuello Alto",
+    "category": "sweaters",
+    "price": 49900,
+    "oldPrice": 59900,
+    "currency": "$",
+    "badge": "sale",
+    "bestseller": true,
+    "colors": [{ "name": "Negro", "hex": "#1F1F1F" }, { "name": "Borravino", "hex": "#6E2B3B" }, { "name": "Crema", "hex": "#EDE6D8" }],
+    "sizes": ["S", "M", "L"],
+    "rating": 4.8,
+    "reviews": 110,
+    "images": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=70",
+      "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70"
+    ],
+    "description": "Sweater de cuello alto en punto fino, ajustado y elegante. La base ideal para construir looks en capas."
+  }
+]

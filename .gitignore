@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Logs / temporales
+*.log
+npm-debug.log*
+
+# Subidas locales del panel PHP (no van al repo)
+/uploads/
+
+# Configuración local sensible del backend PHP
+config/config.local.php

@@ -1,0 +1,52 @@
+<!-- ===== Overlay compartido ===== -->
+<div class="overlay" id="overlay"></div>
+
+<!-- ===== Drawer: Menú mobile ===== -->
+<aside class="drawer menu-drawer" id="menuDrawer" aria-label="Menú de navegación">
+  <div class="drawer__head">
+    <span class="drawer__title">Menú</span>
+    <button class="icon-btn js-menu-close" id="menuClose" aria-label="Cerrar menú"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+
+  <div class="menu-search">
+    <i class="fa-solid fa-magnifying-glass muted"></i>
+    <input type="search" placeholder="¿Qué estás buscando?" class="js-menu-search" aria-label="Buscar">
+  </div>
+
+  <nav class="menu-nav" id="menuNav" aria-label="Categorías">
+    <!-- Inyectado por menu.js a partir de categories.json -->
+  </nav>
+
+  <div class="menu-foot">
+    <div class="menu-foot__links">
+      <a href="nosotros.html" class="link-underline">Nosotros</a>
+      <a href="contacto.html" class="link-underline">Contacto</a>
+      <a href="#" class="link-underline">Ayuda &amp; envíos</a>
+    </div>
+    <div class="menu-foot__social">
+      <a href="https://www.instagram.com/mariagracia.cba" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.facebook.com/mariagracia.cba" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://wa.me/543514227763" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+  </div>
+</aside>
+
+<!-- ===== Drawer: Carrito ===== -->
+<aside class="drawer cart-drawer" id="cartDrawer" aria-label="Carrito de compras">
+  <div class="drawer__head">
+    <span class="drawer__title">Tu carrito</span>
+    <button class="icon-btn" id="cartClose" aria-label="Cerrar carrito"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+
+  <div class="drawer__body" id="cartBody"><!-- Inyectado por cart.js --></div>
+
+  <div class="cart-foot" id="cartFoot" hidden>
+    <div class="cart-foot__row">
+      <span>Subtotal</span>
+      <span class="total" id="cartSubtotal">$0</span>
+    </div>
+    <p class="muted" style="font-size:.8rem" id="cartInstallments"></p>
+    <button class="btn btn--dark btn--block" id="checkoutBtn" style="margin-top:.6rem">Finalizar compra</button>
+    <small>Envío e impuestos calculados en el checkout</small>
+  </div>
+</aside>

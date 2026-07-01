@@ -1,0 +1,114 @@
+/* ============================================================
+   RESPONSIVE.CSS  ·  Overrides mobile-first
+   Base = 320px. Cada breakpoint AÑADE, nunca rompe.
+   Breakpoints: 480 · 768 (tablet) · 1024 · 1280 (desktop)
+   ============================================================ */
+
+/* ============ ≥ 480px (mobiles grandes) ============ */
+@media (min-width: 480px) {
+  .benefits { gap: var(--sp-6); }
+  .ig-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ============ ≥ 600px ============ */
+@media (min-width: 600px) {
+  .cat-scroll { grid-auto-columns: 46%; }
+  .promo__grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ============ ≥ 768px (TABLET) ============ */
+@media (min-width: 768px) {
+  :root { --header-h: 84px; --header-h-shrink: 64px; }
+
+  .product-grid { grid-template-columns: repeat(3, 1fr); gap: var(--sp-6) var(--sp-4); }
+
+  .cat-scroll {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-columns: auto;
+    overflow: visible;
+    margin-inline: 0; padding-inline: 0;
+  }
+
+  .header__logo { font-size: 1.7rem; }
+
+  .editorial {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: var(--sp-8);
+  }
+  .editorial__body { padding-top: 0; }
+  .editorial--reverse .editorial__media { order: 2; }
+
+  .benefits { grid-template-columns: repeat(4, 1fr); }
+  .ig-grid  { grid-template-columns: repeat(4, 1fr); }
+
+  .store { grid-template-columns: 1fr 1fr; gap: var(--sp-8); }
+  .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+
+  /* Footer en columnas */
+  .footer__top { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: var(--sp-6); }
+  .footer__bottom { flex-direction: row; justify-content: space-between; }
+
+  /* Modal quick view en 2 columnas */
+  .modal__dialog { grid-template-columns: 1fr 1fr; }
+
+  /* PDP en 2 columnas con galería sticky */
+  .pdp { grid-template-columns: 1.05fr 1fr; gap: var(--sp-8); align-items: start; }
+  .pdp__gallery { flex-direction: row-reverse; position: sticky; top: calc(var(--header-h) + 1rem); }
+  .pdp__main { flex: 1; }
+  .pdp__thumbs { flex-direction: column; }
+
+  .newsletter__form { margin-top: var(--sp-6); }
+}
+
+/* ============ ≥ 1024px ============ */
+@media (min-width: 1024px) {
+  .product-grid { grid-template-columns: repeat(4, 1fr); } /* desktop: 4 por fila */
+
+  /* Navegación desktop visible, hamburguesa pasa a segundo plano */
+  .nav-desktop {
+    display: flex;
+    gap: var(--sp-6);
+    justify-content: center;
+  }
+  .nav-desktop a {
+    font-size: 0.82rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 500;
+    position: relative;
+    padding-block: var(--sp-2);
+  }
+  .nav-desktop a::after {
+    content: ""; position: absolute; left: 0; bottom: 0;
+    width: 100%; height: 1px; background: currentColor;
+    transform: scaleX(0); transform-origin: right;
+    transition: transform var(--t);
+  }
+  .nav-desktop a:hover { color: var(--secondary-hover); }
+  .nav-desktop a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+  /* En desktop: logo a la izquierda · nav centrada · acciones a la derecha */
+  .header__inner {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "logo nav right";
+  }
+  .header__left { display: none; }   /* hamburguesa + buscar mobile fuera */
+  .header__logo { justify-self: start; }
+  .nav-desktop-extra { display: grid; } /* ícono buscar del grupo derecho */
+
+  .cat-scroll { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ============ ≥ 1280px (DESKTOP amplio) ============ */
+@media (min-width: 1280px) {
+  .cat-scroll { grid-template-columns: repeat(4, 1fr); }
+  .ig-grid { grid-template-columns: repeat(6, 1fr); }
+}
+
+/* ============ Print / fallbacks ============ */
+@media print {
+  .header, .footer, .drawer, .overlay, .toast-wrap { display: none !important; }
+}

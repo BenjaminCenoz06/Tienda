@@ -1,0 +1,55 @@
+<!-- ===== Announcement bar ===== -->
+<div class="announce">
+  <span class="announce__track">Showroom en Córdoba · Rondeau 308 · Envíos a todo el país · 6 cuotas sin interés</span>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="header" id="header">
+  <div class="container-x header__inner">
+    <!-- Zona izquierda mobile: hamburguesa + buscar -->
+    <div class="header__left">
+      <button class="icon-btn js-menu" id="menuBtn" aria-label="Abrir menú" aria-controls="menuDrawer" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <button class="icon-btn js-search-toggle" aria-label="Buscar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+
+    <!-- Navegación desktop (centrada en ≥1024px) -->
+    <nav class="nav-desktop" aria-label="Navegación principal">
+      <a href="productos.html?cat=vestidos">Vestidos</a>
+      <a href="productos.html?cat=sweaters">Sweaters</a>
+      <a href="productos.html?cat=abrigos">Abrigos</a>
+      <a href="productos.html?cat=jeans">Jeans</a>
+      <a href="productos.html">Novedades</a>
+    </nav>
+
+    <a href="index.html" class="header__logo">María<span>&nbsp;Gracia</span></a>
+
+    <!-- Zona derecha: buscar (solo desktop) + favoritos + carrito -->
+    <div class="header__right">
+      <button class="icon-btn js-search-toggle nav-desktop-extra" aria-label="Buscar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <button class="icon-btn js-wish-open" aria-label="Favoritos">
+        <i class="fa-regular fa-heart"></i>
+        <span class="icon-btn__count" id="wishCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="Carrito">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="icon-btn__count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Buscador desplegable (instantáneo) -->
+  <div class="search-bar" id="searchBar" hidden>
+    <div class="container-x search-bar__inner">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="search" id="searchInput" placeholder="Buscar prendas, categorías…" autocomplete="off" aria-label="Buscar">
+      <button class="icon-btn js-search-close" aria-label="Cerrar búsqueda"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="container-x"><div class="search-results" id="searchResults"></div></div>
+  </div>
+</header>

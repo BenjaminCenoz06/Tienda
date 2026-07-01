@@ -1,0 +1,43 @@
+==================================================================
+  CÓMO PONER TUS PROPIAS FOTOS DE PRODUCTO  ·  María Gracia
+==================================================================
+
+1) Guardá tus fotos en ESTA carpeta (/img) con estos nombres:
+
+      img/<id>-1.jpg   →  foto PRINCIPAL del producto
+      img/<id>-2.jpg   →  segunda foto (se ve al pasar el mouse / 2da del detalle)
+
+   (Usá .jpg. Recomendado: 800x1066 px aprox., vertical, máx ~300 KB.)
+
+2) Abrí el archivo  js/config.js  y cambiá esta línea:
+
+      export const IMAGE_MODE = "stock";
+   por:
+      export const IMAGE_MODE = "local";
+
+   Listo. Tus fotos aparecen solas. Si falta alguna, esa prenda
+   muestra la foto de catálogo hasta que la subas.
+
+------------------------------------------------------------------
+  QUÉ ARCHIVO ES CADA PRODUCTO (id  →  nombre)
+------------------------------------------------------------------
+  p01  →  Vestido Lino Toscana          (img/p01-1.jpg , img/p01-2.jpg)
+  p02  →  Sweater Oversize Cashmere     (img/p02-1.jpg , img/p02-2.jpg)
+  p03  →  Abrigo Largo Camel            (img/p03-1.jpg , img/p03-2.jpg)
+  p04  →  Jean Wide Leg Vintage         (img/p04-1.jpg , img/p04-2.jpg)
+  p05  →  Remera Algodón Pima           (img/p05-1.jpg , img/p05-2.jpg)
+  p06  →  Pantalón Sastrero Fluido      (img/p06-1.jpg , img/p06-2.jpg)
+  p07  →  Vestido Slip Satén            (img/p07-1.jpg , img/p07-2.jpg)
+  p08  →  Bolso Cuero Estructurado      (img/p08-1.jpg , img/p08-2.jpg)
+  p09  →  Cardigan Punto Trenzado       (img/p09-1.jpg , img/p09-2.jpg)
+  p10  →  Blazer Doble Botonadura       (img/p10-1.jpg , img/p10-2.jpg)
+  p11  →  Remera Rayas Náuticas         (img/p11-1.jpg , img/p11-2.jpg)
+  p12  →  Pantalón Cargo Lino           (img/p12-1.jpg , img/p12-2.jpg)
+  p13  →  Jean Skinny Negro             (img/p13-1.jpg , img/p13-2.jpg)
+  p14  →  Pañuelo Seda Estampado        (img/p14-1.jpg , img/p14-2.jpg)
+  p15  →  Vestido Camisero Popelín      (img/p15-1.jpg , img/p15-2.jpg)
+  p16  →  Sweater Cuello Alto           (img/p16-1.jpg , img/p16-2.jpg)
+------------------------------------------------------------------
+  ¿Querés cambiar nombres, precios o categorías de los productos?
+  Editá el archivo  data/products.json  (o pedímelo y lo hago yo).
+==================================================================
