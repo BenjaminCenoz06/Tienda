@@ -11,6 +11,9 @@ desktop.ini
 .idea/
 *.swp
 
+# Configuración local de Claude Code (permisos de esta máquina)
+.claude/settings.local.json
+
 # Logs / temporales
 *.log
 npm-debug.log*
